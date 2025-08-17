@@ -7,18 +7,26 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0B3AF1612E513FDC001F42A3 /* SandwichStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B3AF1602E513FDC001F42A3 /* SandwichStore.swift */; };
 		0BD638772E4FF1E400163CC5 /* SandwichesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD638762E4FF1E400163CC5 /* SandwichesApp.swift */; };
 		0BD638792E4FF1E400163CC5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD638782E4FF1E400163CC5 /* ContentView.swift */; };
 		0BD6387B2E4FF1E700163CC5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0BD6387A2E4FF1E700163CC5 /* Assets.xcassets */; };
 		0BD6387E2E4FF1E700163CC5 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0BD6387D2E4FF1E700163CC5 /* Preview Assets.xcassets */; };
+		0BD638852E4FFEAF00163CC5 /* Sandwich.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD638842E4FFEAF00163CC5 /* Sandwich.swift */; };
+		0BD638872E50DA5100163CC5 /* SandwichDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD638862E50DA5100163CC5 /* SandwichDetail.swift */; };
+		0BD638892E50DDAA00163CC5 /* Sandwiches.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0BD638882E50DDAA00163CC5 /* Sandwiches.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		0B3AF1602E513FDC001F42A3 /* SandwichStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SandwichStore.swift; sourceTree = "<group>"; };
 		0BD638732E4FF1E400163CC5 /* Sandwiches.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sandwiches.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0BD638762E4FF1E400163CC5 /* SandwichesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandwichesApp.swift; sourceTree = "<group>"; };
 		0BD638782E4FF1E400163CC5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		0BD6387A2E4FF1E700163CC5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		0BD6387D2E4FF1E700163CC5 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		0BD638842E4FFEAF00163CC5 /* Sandwich.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sandwich.swift; sourceTree = "<group>"; };
+		0BD638862E50DA5100163CC5 /* SandwichDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandwichDetail.swift; sourceTree = "<group>"; };
+		0BD638882E50DDAA00163CC5 /* Sandwiches.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Sandwiches.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -54,7 +62,11 @@
 				0BD638762E4FF1E400163CC5 /* SandwichesApp.swift */,
 				0BD638782E4FF1E400163CC5 /* ContentView.swift */,
 				0BD6387A2E4FF1E700163CC5 /* Assets.xcassets */,
+				0BD638882E50DDAA00163CC5 /* Sandwiches.xcassets */,
 				0BD6387C2E4FF1E700163CC5 /* Preview Content */,
+				0BD638842E4FFEAF00163CC5 /* Sandwich.swift */,
+				0BD638862E50DA5100163CC5 /* SandwichDetail.swift */,
+				0B3AF1602E513FDC001F42A3 /* SandwichStore.swift */,
 			);
 			path = Sandwiches;
 			sourceTree = "<group>";
@@ -125,6 +137,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0BD638892E50DDAA00163CC5 /* Sandwiches.xcassets in Resources */,
 				0BD6387E2E4FF1E700163CC5 /* Preview Assets.xcassets in Resources */,
 				0BD6387B2E4FF1E700163CC5 /* Assets.xcassets in Resources */,
 			);
@@ -137,8 +150,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0B3AF1612E513FDC001F42A3 /* SandwichStore.swift in Sources */,
 				0BD638792E4FF1E400163CC5 /* ContentView.swift in Sources */,
 				0BD638772E4FF1E400163CC5 /* SandwichesApp.swift in Sources */,
+				0BD638852E4FFEAF00163CC5 /* Sandwich.swift in Sources */,
+				0BD638872E50DA5100163CC5 /* SandwichDetail.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -272,6 +288,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Sandwiches/Preview Content\"";
+				DEVELOPMENT_TEAM = Q7L33ASG7W;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -300,6 +317,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Sandwiches/Preview Content\"";
+				DEVELOPMENT_TEAM = Q7L33ASG7W;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
